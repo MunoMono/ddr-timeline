@@ -25,3 +25,9 @@ test-results
 *.njsproj
 *.sln
 *.sw?
+
+# Local environment configuration
+.env
+.env.*
+!.env.example
+!.env.sample
